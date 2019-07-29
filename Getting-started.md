@@ -30,7 +30,7 @@ TE::Application* TE::SetupApplication() {
 ----------------------------------------------------------------------------------------------------------------
 ## Initializing the renderer
 
-The renderer can easily be initialized inside the application's Start() function using the TE::Renderer::Init( TE::GraphicsAPI API, unsigned int width, unsigned int height, std::string title ) function as shown below:
+The renderer can easily be initialized inside the application's Start() function using the TE::Renderer::Init(TE::GraphicsAPI API, unsigned int width, unsigned int height, std::string title) function as shown below:
 
 ```
 class DemoApplication : public TE::Application
