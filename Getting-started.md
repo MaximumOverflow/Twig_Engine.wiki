@@ -27,3 +27,25 @@ TE::Application* TE::SetupApplication() {
     return new TwigTest();
 }
 ```
+----------------------------------------------------------------------------------------------------------------
+## Initializing the renderer
+
+The renderer can easily be initialized inside the application's Start() function using the TE::Renderer::Init(GraphicsAPI API, unsigned int width, unsigned int height, std::string title) function as shown below:
+
+```
+class DemoApplication : public TE::Application
+{
+public:
+    void Start() override {
+        TE::Renderer::Init(TE::GraphicsAPI::OpenGL, 1280, 720, "DemoApplication");
+    }
+
+    void Run() override {}
+
+    ~DemoApplication() override {}
+}
+
+TE::Application* TE::SetupApplication() {
+    return new TwigTest();
+}
+```
